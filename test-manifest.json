@@ -1,7 +1,7 @@
 {
-  "Version": "0.78.71",
+  "Version": "0.79.72",
   "Channel": "test",
-  "Notes": "First friend test build: 4 maps, 4 factions, bots, Recoil Lab, Peek Receipts.",
+  "Notes": "Accounts: create an account and sign in on the Profile tab, then claim a username. Play still works offline.",
   "Files": [
     {
       "Path": "D3D12/D3D12Core.dll",
@@ -115,8 +115,8 @@
     },
     {
       "Path": "Schnitzel_Data/Managed/Assembly-CSharp.dll",
-      "Size": 364032,
-      "Sha256": "483959D975269DBD38E1BF4005DECDC6E1E48D163C070A3ED2C40F18072928CC"
+      "Size": 373760,
+      "Sha256": "1444AD2611BCD35E366D44411C30A05871430C57158A7B9127A7DBF70E420B6C"
     },
     {
       "Path": "Schnitzel_Data/Managed/Fusion.Common.dll",
@@ -806,17 +806,17 @@
     {
       "Path": "Schnitzel_Data/boot.config",
       "Size": 156,
-      "Sha256": "B7D9D6C2BDFC05F8179B65B03CA4F41B22E862AFD7416AC20801174E933980BA"
+      "Sha256": "6027A9C2D0DB92D6D6A081B614BAA4769A57F012BDCBACCF45EEDCDEC49DD6C4"
     },
     {
       "Path": "Schnitzel_Data/globalgamemanagers",
-      "Size": 299204,
-      "Sha256": "ECC735BD20084F081324EFD6B0457F7ADFAF093746E2C92628DCFDC75F86A314"
+      "Size": 299252,
+      "Sha256": "5734BA9234CD7D2C7C152C789F010FC4D610666B71932B667772D88F1B2BCDD3"
     },
     {
       "Path": "Schnitzel_Data/globalgamemanagers.assets",
-      "Size": 790440,
-      "Sha256": "7E1298F309F90F1467E8F878CA18FA10F5A3814898B3EE137C470C0FAC9158AB"
+      "Size": 790552,
+      "Sha256": "AA577DC0F41F0ACA67C4337947FE8CF98DE7E466862162DA12E4183F21223859"
     },
     {
       "Path": "Schnitzel_Data/globalgamemanagers.assets.resS",
@@ -831,7 +831,7 @@
     {
       "Path": "Schnitzel_Data/resources.assets",
       "Size": 970440,
-      "Sha256": "24A34B8F7F0F34D897076F12101284ECD409E5C097E1B661D8FE8F88232586DE"
+      "Sha256": "062C883663BB59AACA82A77347F7FAE42605BC2174A2921169B45169E85EC3B1"
     },
     {
       "Path": "Schnitzel_Data/resources.assets.resS",
@@ -841,7 +841,7 @@
     {
       "Path": "Schnitzel_Data/sharedassets0.assets",
       "Size": 16129456,
-      "Sha256": "23C683BDF12CFDBF4D71FEE7B845DCE3AD0E3AA460D93EFF10A0B26547390C55"
+      "Sha256": "37B4CB6A82B2E189CE42F6688C2391BCA5B45616486D413FDFBA44E0B5D7C94A"
     },
     {
       "Path": "Schnitzel_Data/sharedassets0.assets.resS",
