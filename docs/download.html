@@ -14,9 +14,10 @@ figure { margin: 0; background: var(--panel); border-radius: 8px; overflow: hidd
 figure img { width: 100%; display: block; } figcaption { padding: 8px 12px; color: var(--dim); }
 footer { text-align: center; color: var(--dim); padding: 24px 16px; font-size: 14px; }</style></head><body>
 <nav><a href="./" class="logo">SCHNITZEL</a><a href="download.html">Download</a><a href="patch-notes.html">Patch notes</a></nav><main>
-<section class="hero"><h1>Download</h1><p>Current test build: <b id="v">loading</b></p><a class="button" href="https://github.com/robertpierson/schnitzel-releases/releases/download/test/SchnitzelLauncher.exe">Download SchnitzelLauncher.exe</a><ol>
-<li>Run SchnitzelLauncher.exe. It installs the game to your user folder, keeps it updated and starts it.</li>
+<section class="hero"><h1>Download</h1><p>Test builds are invite-only: you need an invite link from a friend who plays.</p><p>Current test build: <b id="v">loading</b></p><a class="button" href="https://github.com/robertpierson/schnitzel-releases/releases/download/test/SchnitzelLauncher.exe">Download SchnitzelLauncher.exe</a><ol>
+<li id="inv" style="display:none">Your invite code: <b id="code"></b> (the launcher asks for it once).</li><li>Run SchnitzelLauncher.exe. It installs the game to your user folder, keeps it updated and starts it.</li>
 <li>Windows may say "Windows protected your PC" (the launcher is not code-signed yet): click <b>More info</b>, then <b>Run anyway</b>.</li>
 <li>Windows 10 or 11, 64-bit. About 140 MB.</li></ol></section>
-<script>fetch("https://raw.githubusercontent.com/robertpierson/schnitzel-releases/main/test-manifest.json").then(r=>r.json()).then(m=>{document.getElementById("v").textContent=m.Version}).catch(()=>{document.getElementById("v").textContent="unavailable"})</script>
+<script>var c=new URLSearchParams(location.hash.slice(1)).get("invite");if(c){document.getElementById("code").textContent=c;document.getElementById("inv").style.display="list-item"}</script>
+<script>fetch("https://sqqiubxhleighqofmqjy.supabase.co/rest/v1/rpc/release_info",{method:"POST",headers:{apikey:"sb_publishable_KFZ0ZlcrLhc5UdKNB5b_QA_ly2d-phF","Content-Type":"application/json"},body:"{}"}).then(r=>r.json()).then(m=>{document.getElementById("v").textContent=m.Version}).catch(()=>{document.getElementById("v").textContent="unavailable"})</script>
 </main><footer>Free to play. Fair by design: no pay-to-win, server-decided hits, equal visibility on every setting.</footer></body></html>
