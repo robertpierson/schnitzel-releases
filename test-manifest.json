@@ -1,7 +1,7 @@
 {
-  "Version": "0.79.74",
+  "Version": "0.79.75",
   "Channel": "test",
-  "Notes": "Parties: invite online friends (up to 4), join an invite, leave. When the party leader presses HOST, party members get a JOIN PARTY MATCH button in the friends panel.",
+  "Notes": "Recent players: people you played with appear in the friends panel with ADD and REPORT. Online players now show their real names in matches.",
   "Files": [
     {
       "Path": "D3D12/D3D12Core.dll",
@@ -115,8 +115,8 @@
     },
     {
       "Path": "Schnitzel_Data/Managed/Assembly-CSharp.dll",
-      "Size": 383488,
-      "Sha256": "9D17752C4337AEFC87A1A49987EAD300AB7EFC66BE06AD3DEE1126612AB217C8"
+      "Size": 387584,
+      "Sha256": "DF5EABD4C2E6F535E592939D8D7EE8E94AC23DCC431E0A744D6AB5BA3C51F1CD"
     },
     {
       "Path": "Schnitzel_Data/Managed/Fusion.Common.dll",
@@ -806,17 +806,17 @@
     {
       "Path": "Schnitzel_Data/boot.config",
       "Size": 156,
-      "Sha256": "DC58E564D2446F0A9870DEE1559413AB95CF8864B209D868FC1B1D5E1F161EA2"
+      "Sha256": "1D756FA39C15BFCDCA9283728AF9D31AE8806F884734B1CDFBE01BE0C2E7E600"
     },
     {
       "Path": "Schnitzel_Data/globalgamemanagers",
       "Size": 299252,
-      "Sha256": "7CD9CF247ABD6F2453027153E08E93C7D91A69227B5B19D89C41C27D00A23AE3"
+      "Sha256": "00154BE93E45200B94F9969A76444119747B563A3EFD6379C12E7B5F9DEA26DF"
     },
     {
       "Path": "Schnitzel_Data/globalgamemanagers.assets",
       "Size": 790552,
-      "Sha256": "AA577DC0F41F0ACA67C4337947FE8CF98DE7E466862162DA12E4183F21223859"
+      "Sha256": "47291A742D507A2077DC253ADF49AA5D66108194FBAEAD20430C8F1A4809C34F"
     },
     {
       "Path": "Schnitzel_Data/globalgamemanagers.assets.resS",
@@ -840,8 +840,8 @@
     },
     {
       "Path": "Schnitzel_Data/sharedassets0.assets",
-      "Size": 16129456,
-      "Sha256": "37B4CB6A82B2E189CE42F6688C2391BCA5B45616486D413FDFBA44E0B5D7C94A"
+      "Size": 16129712,
+      "Sha256": "8BB2871B06844C7A09EB963FC6C817495364F77F9AF6581BD5150F5428903601"
     },
     {
       "Path": "Schnitzel_Data/sharedassets0.assets.resS",
