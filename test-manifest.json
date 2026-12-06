@@ -1,7 +1,7 @@
 {
-  "Version": "0.79.73",
+  "Version": "0.79.74",
   "Channel": "test",
-  "Notes": "Friends: add friends by username, accept or decline requests, see who is online or in a match, remove or block. Find it on the Profile tab after signing in.",
+  "Notes": "Parties: invite online friends (up to 4), join an invite, leave. When the party leader presses HOST, party members get a JOIN PARTY MATCH button in the friends panel.",
   "Files": [
     {
       "Path": "D3D12/D3D12Core.dll",
@@ -115,8 +115,8 @@
     },
     {
       "Path": "Schnitzel_Data/Managed/Assembly-CSharp.dll",
-      "Size": 379904,
-      "Sha256": "61D15515C9D2668E54344278D2803F022EA19849D91305F9DAC27ACF9667F40C"
+      "Size": 383488,
+      "Sha256": "9D17752C4337AEFC87A1A49987EAD300AB7EFC66BE06AD3DEE1126612AB217C8"
     },
     {
       "Path": "Schnitzel_Data/Managed/Fusion.Common.dll",
@@ -806,12 +806,12 @@
     {
       "Path": "Schnitzel_Data/boot.config",
       "Size": 156,
-      "Sha256": "AFF6C7CE3AB2689C6A04AF8E11E24E1D12EFB2692C418A044576215C966D154D"
+      "Sha256": "DC58E564D2446F0A9870DEE1559413AB95CF8864B209D868FC1B1D5E1F161EA2"
     },
     {
       "Path": "Schnitzel_Data/globalgamemanagers",
       "Size": 299252,
-      "Sha256": "ECBF9978B68BC9DC0BBED98A6D6FC80F92940892887208D459906C22D9D22047"
+      "Sha256": "7CD9CF247ABD6F2453027153E08E93C7D91A69227B5B19D89C41C27D00A23AE3"
     },
     {
       "Path": "Schnitzel_Data/globalgamemanagers.assets",
@@ -831,7 +831,7 @@
     {
       "Path": "Schnitzel_Data/resources.assets",
       "Size": 970440,
-      "Sha256": "062C883663BB59AACA82A77347F7FAE42605BC2174A2921169B45169E85EC3B1"
+      "Sha256": "241BA42B768D5DAF048391C3FAEF7E5A8A1B42A83E54E23A0B9047192DA7C31F"
     },
     {
       "Path": "Schnitzel_Data/resources.assets.resS",
